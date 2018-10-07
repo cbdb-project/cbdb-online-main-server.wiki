@@ -2,7 +2,7 @@
 
 ## 1. Route
 
-文件路徑`/routes/web.php`
+文件路徑`[/routes/web.php](../)`
 
 ```php
 Route::resource('addresscodes', 'AddressCodesController', ['name' => [
