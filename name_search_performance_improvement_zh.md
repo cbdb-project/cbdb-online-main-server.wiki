@@ -2,7 +2,7 @@
 
 _從 1500 毫秒到 3 毫秒：倒排索引在 CBDB 的落地_
 
-[English Version](name_search_performance_improvement_en.md)
+[English Version](name_search_performance_improvement_en)
 
 ---
 
