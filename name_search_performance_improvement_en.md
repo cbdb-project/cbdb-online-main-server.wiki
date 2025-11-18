@@ -1,4 +1,4 @@
-# Making Historical Figure Search 500× Faster
+# Making Historical Figure Search 500x Faster
 
 _From 1500 milliseconds to 3 milliseconds: Implementing inverted indexing at CBDB_
 
