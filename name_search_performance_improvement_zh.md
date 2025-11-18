@@ -2,6 +2,8 @@
 
 _從 1500 毫秒到 3 毫秒：倒排索引在 CBDB 的落地_
 
+[English Version](./name_search_performance_improvement_en.md)
+
 ---
 
 CBDB 目前收錄約 **65 萬名**歷史人物、**100 萬條**姓名記錄。過去搜尋如「蘇軾」「安石」等名稱，常需要 1～2 秒；在大量查詢中，延遲會累積成顯著的研究成本。
