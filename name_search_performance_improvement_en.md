@@ -2,7 +2,7 @@
 
 _From 1500 milliseconds to 3 milliseconds: Implementing inverted indexing at CBDB_
 
-[中文版](./name_search_performance_improvement_zh.md)
+[中文版](name_search_performance_improvement_zh)
 
 ---
 
