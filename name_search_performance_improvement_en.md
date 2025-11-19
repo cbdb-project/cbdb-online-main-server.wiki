@@ -197,9 +197,9 @@ With this faster foundation, future enhancements can explore pinyin search, vari
 
 For detailed design principles, implementation details, and code:
 
-- **[Complete Technical Documentation](../../blob/develop/NAME_SEARCH_PERFORMANCE_IMPROVEMENT.md)** - Includes decomposition algorithms, memory optimization, transaction management, etc.
-- **[Command-Line Tools](../../blob/develop/NAME_SEARCH_COMMANDS.md)** - Index rebuilding, traditional/simplified mapping import, and operation guides
-- **[Other Performance Optimizations](../../blob/develop/CODES_PERFORMANCE.md)** - Other CBDB system optimizations
+- **[Complete Technical Documentation](../blob/develop/NAME_SEARCH_PERFORMANCE_IMPROVEMENT.md)** - Includes decomposition algorithms, memory optimization, transaction management, etc.
+- **[Command-Line Tools](../blob/develop/NAME_SEARCH_COMMANDS.md)** - Index rebuilding, traditional/simplified mapping import, and operation guides
+- **[Other Performance Optimizations](../blob/develop/CODES_PERFORMANCE.md)** - Other CBDB system optimizations
 
 ### Core Code
 
