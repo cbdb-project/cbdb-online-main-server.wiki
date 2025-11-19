@@ -229,6 +229,6 @@ For detailed design principles, implementation details, and code:
 
 ---
 
-_Written by the CBDB Technical Team, November 2025_
+_Written by Frank Lin, November 2025_
 
 _For technical questions or suggestions, please contact us via [GitHub Issues](https://github.com/cbdb-project/cbdb-online-main-server/issues)_
