@@ -229,6 +229,6 @@ CREATE TABLE CBDB__NAME_FTS (
 
 ---
 
-_本文由 CBDB 技術團隊撰寫，2025年11月_
+_本文由 Frank Lin 撰寫，2025年11月_
 
 _技術問題或建議歡迎通過 [GitHub Issues](https://github.com/cbdb-project/cbdb-online-main-server/issues) 聯繫我們_
